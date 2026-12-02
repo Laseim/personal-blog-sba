@@ -1,0 +1,169 @@
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e5e7eb; /* Smoke gray */
+    color: #333333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Header styling */
+header {
+    text-align: center;
+    background-color: #1e293b;
+    color: #ffffff;
+    padding: 35px 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #60a5fa;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #d1d5db;
+}
+
+/* Main content layout */
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Form and blog sections */
+section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    color: #1e3a5f;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #dbeafe;
+    padding-bottom: 10px;
+}
+
+/* Form styling */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    color: #374151;
+    margin-bottom: 8px;
+}
+
+/* Input and textarea styling */
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #9ca3af;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+    background-color: #f9fafb;
+    color: #111827;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Input focus effect */
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Error messages */
+.error-message {
+    display: block;
+    color: #dc2626;
+    font-size: 13px;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+/* Button styling */
+button {
+    background-color: #2563eb;
+    color: #ffffff;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #1e40af;
+}
+
+/* Blog post display area */
+.blog-card {
+    background-color: #f3f4f6;
+    border-left: 5px solid #2563eb;
+    padding: 20px;
+    margin-bottom: 18px;
+    border-radius: 6px;
+}
+
+.blog-card h3 {
+    color: #1e3a5f;
+    margin-bottom: 10px;
+}
+
+.blog-card p {
+    color: #4b5563;
+    margin-bottom: 12px;
+}
+
+.blog-card h4 {
+    color: #2563eb;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: #6b7280;
+    padding: 20px;
+    font-size: 14px;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    button {
+        width: 100%;
+    }
+}

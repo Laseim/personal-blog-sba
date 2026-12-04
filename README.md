@@ -1,5 +1,6 @@
 # Personal blog SBA
-https://github.com/Laseim/personal-blog-sba
+Live demo 
+http://127.0.0.1:5500/personal-blog-sba/index.html
 
 ## A brief description of this project-
 My project includes a personal blog about fitness and wellness. It includes a heading with a slogan move more, stress less. 
